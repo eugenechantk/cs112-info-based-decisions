@@ -113,3 +113,12 @@ Original number of observations..............  79
 Original number of treated obs...............  4 
 Matched number of observations...............  4 
 Matched number of observations  (unweighted).  4 
+
+
+
+Most occurred interaction terms:
+wardur: |||
+garm: ||
+area: |||
+factnum: ||
+wartype: |
